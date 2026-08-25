@@ -1,0 +1,26 @@
+Welcome to SWI-Prolog (threaded, 64 bits, version 10.0.2)
+SWI-Prolog comes with ABSOLUTELY NO WARRANTY. This is free software.
+Please run ?- license. for legal details.
+
+For online help and background, visit https://www.swi-prolog.org
+For built-in help, use ?- help(Topic). or ?- apropos(Word).
+
+5 ?- consult(['c:/Users/wadat/Student_Work/monika_family.pl']).
+true.
+
+6 ?- father(x,monika).
+false.
+
+7 ?- father(X,monika).
+X = sheshrao.
+
+8 ?- mother(X,monika).
+X = sunita .
+
+9 ?- grandfather(x,monika).
+false.
+
+10 ?- grandfather(X,monika).
+X = vasant .
+
+11 ?- 
